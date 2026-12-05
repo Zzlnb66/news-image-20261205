@@ -18,9 +18,15 @@ HERE = Path(__file__).resolve().parent
 
 
 def main():
+    src = HERE / "entry.png"
+    if not src.is_file():
+        raise SystemExit("entry.png is missing beside main.py")
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(HERE / "entry.png", out_dir / "entry.png")
+    dst = out_dir / "entry.png"
+    shutil.copyfile(src, dst)
+    if dst.stat().st_size != src.stat().st_size:
+        raise SystemExit("copied entry.png does not match the original")
 
 
 if __name__ == "__main__":
