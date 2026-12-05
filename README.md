@@ -1,6 +1,6 @@
 [![make.fun competition](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/Zzlnb666/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/Zzlnb666/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Zzlnb66/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Zzlnb66/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 # The World in One Image — 5 December 2026
 
